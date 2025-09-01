@@ -64,7 +64,7 @@ const fast = ref([
   },
   {
     name: "Double Black Label cc",
-    price: 800,
+    price: 600,
     category: "MAIN COURSE",
     mini: 2,
     description: "Juicy beef patty with melted cheese on a toasted bun",
@@ -85,7 +85,7 @@ const fast = ref([
   },
   {
     name: "Black Label Half",
-    price: 700,
+    price: 600,
     category: "MAIN COURSE",
     mini: 3,
     description: "Juicy beef patty with melted cheese on a toasted bun",
@@ -106,7 +106,7 @@ const fast = ref([
   },
   {
     name: "Red Label cc",
-    price: 600,
+    price: 500,
     category: "MAIN COURSE",
     mini: 4,
     description: "Juicy beef patty with melted cheese on a toasted bun",
@@ -127,7 +127,7 @@ const fast = ref([
   },
   {
     name: "Gordon cc",
-    price: 500,
+    price: 400,
     category: "MAIN COURSE",
     mini: 5,
     description: "Juicy beef patty with melted cheese on a toasted bun",
@@ -190,7 +190,7 @@ const fast = ref([
   },
   {
     name: "Jagamaster cc",
-    price: 600,
+    price: 500,
     category: "MAIN COURSE",
     mini: 10,
     description: "Juicy beef patty with melted cheese on a toasted bun",
