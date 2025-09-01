@@ -9,6 +9,7 @@ import stoli from "./assets/stoli.jpeg";
 import amarula from "./assets/amarula.jpeg";
 import jaga from "./assets/jaga.jpeg";
 import aca from "./assets/aca.jpeg";
+import wine from "./assets/wine.jpeg";
 
 const getImage = (index) => {
   return index === 0
@@ -24,18 +25,20 @@ const getImage = (index) => {
     : index === 5
     ? stoli
     : index === 6
-    ? stoli
-    : index === 7
-    ? stoli
-    : index === 8
     ? amarula
-    : index === 9
+    : index === 7
     ? jaga
+    : index === 8
+    ? aca
+    : index === 9
+    ? wine
     : index === 10
     ? aca
     : index === 11
-    ? gold
-    : gold;
+    ? wine
+    : index === 12
+    ? wine
+    : wine;
 };
 
 const isSpecial = ref(false);
@@ -200,6 +203,34 @@ const fast = ref([
     price: 1500,
     category: "MAIN COURSE",
     mini: 11,
+    description: "Juicy beef patty with melted cheese on a toasted bun",
+  },
+  {
+    name: "ጉደር ትልቁ",
+    price: 500,
+    category: "MAIN COURSE",
+    mini: 12,
+    description: "Juicy beef patty with melted cheese on a toasted bun",
+  },
+  {
+    name: "አዋሽ",
+    price: 550,
+    category: "MAIN COURSE",
+    mini: 12,
+    description: "Juicy beef patty with melted cheese on a toasted bun",
+  },
+  {
+    name: "አክሱማዊት",
+    price: 800,
+    category: "MAIN COURSE",
+    mini: 12,
+    description: "Juicy beef patty with melted cheese on a toasted bun",
+  },
+  {
+    name: "ከሚላ",
+    price: 800,
+    category: "MAIN COURSE",
+    mini: 12,
     description: "Juicy beef patty with melted cheese on a toasted bun",
   },
 ]);
